@@ -1,0 +1,20 @@
+{
+    "project": "AutoScope",
+    "total_vehicles": 98409,
+    "total_brands": 9,
+    "total_models": 195,
+    "average_price": 16777.29216839923,
+    "median_price": 14490.0,
+    "average_mileage": 23245.81232407605,
+    "average_mpg": 55.22291222178996,
+    "minimum_year": 1970,
+    "maximum_year": 2020,
+    "reference_year": 2020,
+    "currency": "GBP",
+    "recommended_clustering_algorithm": "Hierarchical",
+    "number_of_market_segments": 2,
+    "unusual_vehicles": 4819,
+    "unusual_vehicle_percentage": 4.896909835482527,
+    "price_prediction_model": "XGBoost",
+    "price_prediction_mae": 1081.6404700366938
+}

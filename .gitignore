@@ -1,0 +1,47 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Environment variables and secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Temporary files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Intermediate processed datasets
+data/processed/combined_cars.csv
+data/processed/cleaned_cars.csv
+data/processed/pca_vehicle_dataset.csv
+data/processed/pca_components.csv
+data/processed/kmeans_clustered_vehicles.csv
+data/processed/hierarchical_clustered_vehicles.csv
+data/processed/dbscan_clustered_vehicles.csv
+data/processed/final_segmented_vehicles.csv
+data/processed/regression_train.csv
+data/processed/regression_test.csv
+data/processed/price_prediction_results.csv
+data/processed/final_price_predictions.csv
+data/processed/dbscan_noise_vehicles.csv
+data/processed/final_premium_price_review.csv
+data/processed/final_pricing_opportunities.csv
+
+# Intermediate NumPy artifacts
+data/processed/*.npy
+data/processed/*.npz

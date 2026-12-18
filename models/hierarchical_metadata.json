@@ -1,0 +1,37 @@
+{
+    "project": "AutoScope",
+    "algorithm": "Agglomerative Clustering",
+    "linkage": "ward",
+    "number_of_clusters": 2,
+    "use_pca": true,
+    "total_vehicles": 98409,
+    "direct_training_records": 5000,
+    "approximate_assignment_records": 93409,
+    "assignment_method": "KNN Approximation",
+    "knn_neighbors": 1,
+    "assignment_cv_agreement": 0.9993033530217743,
+    "evaluation_sample_size": 3000,
+    "evaluation_space": "Original preprocessed features",
+    "clustering_features": [
+        "car_age",
+        "mileage",
+        "mpg",
+        "engineSize",
+        "tax",
+        "brand",
+        "fuelType",
+        "transmission"
+    ],
+    "metrics": {
+        "Silhouette Score": 0.22472621952651187,
+        "Davies-Bouldin Index": 1.5417628457120123,
+        "Calinski-Harabasz Score": 721.5223816959075
+    },
+    "adjusted_rand_index_vs_kmeans": 0.2230357389174551,
+    "segment_mapping": {
+        "0": "Mid-Range Vehicles - H0",
+        "1": "Fuel-Efficient Vehicles - H1"
+    },
+    "reference_year": 2020,
+    "random_state": 42
+}

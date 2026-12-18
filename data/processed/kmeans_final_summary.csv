@@ -1,0 +1,10 @@
+Metric,Value
+Algorithm,K-Means
+Total Vehicles,98409
+Number of Clusters,6
+Selected Method,K-Means With PCA
+Silhouette Score,0.2007
+Davies-Bouldin Index,1.5552
+Calinski-Harabasz Score,601.142
+Pipeline Consistency,True
+Model Size (MB),0.3842

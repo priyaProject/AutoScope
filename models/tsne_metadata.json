@@ -1,0 +1,26 @@
+{
+    "project": "AutoScope",
+    "algorithm": "t-SNE",
+    "total_vehicle_records": 98409,
+    "visualization_records": 5000,
+    "original_dimensions": 23,
+    "input_dimensions": 9,
+    "output_dimensions": 2,
+    "tested_perplexity_values": [
+        15,
+        30,
+        50
+    ],
+    "best_perplexity": 50,
+    "tsne_trustworthiness": 0.9879790756729304,
+    "pca_trustworthiness": 0.8963292026409345,
+    "trustworthiness_neighbors": 10,
+    "trustworthiness_sample_size": 1000,
+    "random_state": 42,
+    "max_iter": 750,
+    "learning_rate": "auto",
+    "method": "barnes_hut",
+    "input_representation": "PCA",
+    "purpose": "Visualization Only",
+    "sklearn_version": "1.9.1"
+}

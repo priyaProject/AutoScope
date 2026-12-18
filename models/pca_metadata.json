@@ -1,0 +1,70 @@
+{
+    "project": "AutoScope",
+    "reference_year": 2020,
+    "total_records": 98409,
+    "original_dimensions": 23,
+    "reduced_dimensions": 9,
+    "variance_threshold": 0.9,
+    "variance_retained": 0.9086097419785161,
+    "clustering_features": [
+        "car_age",
+        "mileage",
+        "mpg",
+        "engineSize",
+        "tax",
+        "brand",
+        "fuelType",
+        "transmission"
+    ],
+    "log_transformed_features": [
+        "car_age",
+        "mpg",
+        "engineSize"
+    ],
+    "standard_scaled_features": [
+        "mileage",
+        "tax"
+    ],
+    "categorical_features": [
+        "brand",
+        "fuelType",
+        "transmission"
+    ],
+    "encoded_feature_names": [
+        "log_numeric__car_age",
+        "log_numeric__mpg",
+        "log_numeric__engineSize",
+        "standard_numeric__mileage",
+        "standard_numeric__tax",
+        "categorical__brand_Audi",
+        "categorical__brand_BMW",
+        "categorical__brand_Ford",
+        "categorical__brand_Hyundai",
+        "categorical__brand_Mercedes-Benz",
+        "categorical__brand_Skoda",
+        "categorical__brand_Toyota",
+        "categorical__brand_Vauxhall",
+        "categorical__brand_Volkswagen",
+        "categorical__fuelType_Diesel",
+        "categorical__fuelType_Electric",
+        "categorical__fuelType_Hybrid",
+        "categorical__fuelType_Other",
+        "categorical__fuelType_Petrol",
+        "categorical__transmission_Automatic",
+        "categorical__transmission_Manual",
+        "categorical__transmission_Other",
+        "categorical__transmission_Semi-Auto"
+    ],
+    "principal_components": [
+        "PC1",
+        "PC2",
+        "PC3",
+        "PC4",
+        "PC5",
+        "PC6",
+        "PC7",
+        "PC8",
+        "PC9"
+    ],
+    "random_state": 42
+}

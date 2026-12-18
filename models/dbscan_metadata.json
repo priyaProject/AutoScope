@@ -1,0 +1,39 @@
+{
+    "project": "AutoScope",
+    "algorithm": "DBSCAN",
+    "eps": 1.3509,
+    "min_samples": 30,
+    "number_of_clusters": 2,
+    "total_vehicles": 98409,
+    "direct_training_records": 5000,
+    "approximate_assignment_records": 93409,
+    "core_points": 4250,
+    "noise_vehicles": 4819,
+    "noise_percentage": 4.896909835482527,
+    "assignment_method": "Nearest Core Approximation",
+    "clustering_features": [
+        "car_age",
+        "mileage",
+        "mpg",
+        "engineSize",
+        "tax",
+        "brand",
+        "fuelType",
+        "transmission"
+    ],
+    "metrics": {
+        "Number of Clusters": 2,
+        "Coverage (%)": 95.16666666666667,
+        "Noise (%)": 4.833333333333329,
+        "Silhouette Score": 0.2362049029337516,
+        "Davies-Bouldin Index": 1.4905545532555338,
+        "Calinski-Harabasz Score": 773.5731080240545
+    },
+    "segment_mapping": {
+        "0": "Mid-Range Vehicles - D0",
+        "1": "Fuel-Efficient Vehicles - D1",
+        "-1": "Unusual / Unassigned Vehicle"
+    },
+    "reference_year": 2020,
+    "random_state": 42
+}

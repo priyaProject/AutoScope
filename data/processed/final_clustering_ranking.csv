@@ -1,0 +1,4 @@
+Algorithm,Training Records,Evaluation Records,Number of Clusters,Coverage (%),Noise (%),Silhouette Score,Davies-Bouldin Index,Calinski-Harabasz Score,Silhouette Rank,Davies-Bouldin Rank,Calinski-Harabasz Rank,Coverage Rank,Overall Rank Score
+Hierarchical,5000,2855,2,100.0,0.0,0.23620490729808807,1.4905552227917818,773.5731089957796,1.5,1.5,1.5,1.5,1.5
+DBSCAN,5000,2855,2,95.16666666666667,4.833333333333329,0.23620490729808807,1.4905552227917818,773.5731089957796,1.5,1.5,1.5,3.0,1.875
+K-Means,5000,2855,6,100.0,0.0,0.20881350338459015,1.556819316235263,610.4084979997524,3.0,3.0,3.0,1.5,2.625

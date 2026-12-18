@@ -1,0 +1,14 @@
+Metric,Value
+Algorithm,Hierarchical
+Total Vehicles,98409
+Direct Training Records,5000
+Approximate Assignments,93409
+Best Linkage,ward
+Number of Clusters,2
+Silhouette Score,0.2247
+Davies-Bouldin Index,1.5418
+Calinski-Harabasz Score,721.5224
+KNN CV Agreement (%),99.93
+ARI vs K-Means,0.223
+Prediction Time (ms),34.59
+Pipeline Consistency,True

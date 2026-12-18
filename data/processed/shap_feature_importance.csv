@@ -1,0 +1,219 @@
+Feature,Mean Absolute SHAP,Mean SHAP
+car_age,3669.3381266847377,400.44443377998016
+mileage,2491.3573176589034,-31.906756223505102
+mpg,1551.7247010556262,-66.4873937574436
+tax,1292.5790280447015,48.39391889698653
+engineSize,1172.665636773231,54.40400611109255
+brand_Audi,0.0,0.0
+brand_BMW,0.0,0.0
+brand_Ford,0.0,0.0
+brand_Hyundai,0.0,0.0
+brand_Mercedes-Benz,0.0,0.0
+brand_Skoda,0.0,0.0
+brand_Toyota,0.0,0.0
+brand_Vauxhall,0.0,0.0
+brand_Volkswagen,0.0,0.0
+model_1 SERIES,0.0,0.0
+model_180,0.0,0.0
+model_2 SERIES,0.0,0.0
+model_200,0.0,0.0
+model_220,0.0,0.0
+model_230,0.0,0.0
+model_3 SERIES,0.0,0.0
+model_4 SERIES,0.0,0.0
+model_5 SERIES,0.0,0.0
+model_6 SERIES,0.0,0.0
+model_7 SERIES,0.0,0.0
+model_8 SERIES,0.0,0.0
+model_A CLASS,0.0,0.0
+model_A1,0.0,0.0
+model_A2,0.0,0.0
+model_A3,0.0,0.0
+model_A4,0.0,0.0
+model_A5,0.0,0.0
+model_A6,0.0,0.0
+model_A7,0.0,0.0
+model_A8,0.0,0.0
+model_ACCENT,0.0,0.0
+model_ADAM,0.0,0.0
+model_AGILA,0.0,0.0
+model_AMAROK,0.0,0.0
+model_AMICA,0.0,0.0
+model_AMPERA,0.0,0.0
+model_ANTARA,0.0,0.0
+model_ARTEON,0.0,0.0
+model_ASTRA,0.0,0.0
+model_AURIS,0.0,0.0
+model_AVENSIS,0.0,0.0
+model_AYGO,0.0,0.0
+model_B CLASS,0.0,0.0
+model_B-MAX,0.0,0.0
+model_BEETLE,0.0,0.0
+model_C CLASS,0.0,0.0
+model_C-HR,0.0,0.0
+model_C-MAX,0.0,0.0
+model_CADDY,0.0,0.0
+model_CADDY LIFE,0.0,0.0
+model_CADDY MAXI,0.0,0.0
+model_CADDY MAXI LIFE,0.0,0.0
+model_CALIFORNIA,0.0,0.0
+model_CAMRY,0.0,0.0
+model_CARAVELLE,0.0,0.0
+model_CASCADA,0.0,0.0
+model_CC,0.0,0.0
+model_CITIGO,0.0,0.0
+model_CL CLASS,0.0,0.0
+model_CLA CLASS,0.0,0.0
+model_CLC CLASS,0.0,0.0
+model_CLK,0.0,0.0
+model_CLS CLASS,0.0,0.0
+model_COMBO LIFE,0.0,0.0
+model_COROLLA,0.0,0.0
+model_CORSA,0.0,0.0
+model_CROSSLAND X,0.0,0.0
+model_E CLASS,0.0,0.0
+model_ECOSPORT,0.0,0.0
+model_EDGE,0.0,0.0
+model_EOS,0.0,0.0
+model_ESCORT,0.0,0.0
+model_FABIA,0.0,0.0
+model_FIESTA,0.0,0.0
+model_FOCUS,0.0,0.0
+model_FOX,0.0,0.0
+model_FUSION,0.0,0.0
+model_G CLASS,0.0,0.0
+model_GALAXY,0.0,0.0
+model_GETZ,0.0,0.0
+model_GL CLASS,0.0,0.0
+model_GLA CLASS,0.0,0.0
+model_GLB CLASS,0.0,0.0
+model_GLC CLASS,0.0,0.0
+model_GLE CLASS,0.0,0.0
+model_GLS CLASS,0.0,0.0
+model_GOLF,0.0,0.0
+model_GOLF SV,0.0,0.0
+model_GRAND C-MAX,0.0,0.0
+model_GRAND TOURNEO CONNECT,0.0,0.0
+model_GRANDLAND X,0.0,0.0
+model_GT86,0.0,0.0
+model_GTC,0.0,0.0
+model_HILUX,0.0,0.0
+model_I10,0.0,0.0
+model_I20,0.0,0.0
+model_I3,0.0,0.0
+model_I30,0.0,0.0
+model_I40,0.0,0.0
+model_I8,0.0,0.0
+model_I800,0.0,0.0
+model_INSIGNIA,0.0,0.0
+model_IONIQ,0.0,0.0
+model_IQ,0.0,0.0
+model_IX20,0.0,0.0
+model_IX35,0.0,0.0
+model_JETTA,0.0,0.0
+model_KA,0.0,0.0
+model_KA+,0.0,0.0
+model_KADJAR,0.0,0.0
+model_KAMIQ,0.0,0.0
+model_KAROQ,0.0,0.0
+model_KODIAQ,0.0,0.0
+model_KONA,0.0,0.0
+model_KUGA,0.0,0.0
+model_LAND CRUISER,0.0,0.0
+model_M CLASS,0.0,0.0
+model_M2,0.0,0.0
+model_M3,0.0,0.0
+model_M4,0.0,0.0
+model_M5,0.0,0.0
+model_M6,0.0,0.0
+model_MERIVA,0.0,0.0
+model_MOKKA,0.0,0.0
+model_MOKKA X,0.0,0.0
+model_MONDEO,0.0,0.0
+model_MUSTANG,0.0,0.0
+model_OCTAVIA,0.0,0.0
+model_PASSAT,0.0,0.0
+model_POLO,0.0,0.0
+model_PRIUS,0.0,0.0
+model_PROACE VERSO,0.0,0.0
+model_PUMA,0.0,0.0
+model_Q2,0.0,0.0
+model_Q3,0.0,0.0
+model_Q5,0.0,0.0
+model_Q7,0.0,0.0
+model_Q8,0.0,0.0
+model_R CLASS,0.0,0.0
+model_R8,0.0,0.0
+model_RANGER,0.0,0.0
+model_RAPID,0.0,0.0
+model_RAV4,0.0,0.0
+model_ROOMSTER,0.0,0.0
+model_RS3,0.0,0.0
+model_RS4,0.0,0.0
+model_RS5,0.0,0.0
+model_RS6,0.0,0.0
+model_RS7,0.0,0.0
+model_S CLASS,0.0,0.0
+model_S-MAX,0.0,0.0
+model_S3,0.0,0.0
+model_S4,0.0,0.0
+model_S5,0.0,0.0
+model_S8,0.0,0.0
+model_SANTA FE,0.0,0.0
+model_SCALA,0.0,0.0
+model_SCIROCCO,0.0,0.0
+model_SHARAN,0.0,0.0
+model_SHUTTLE,0.0,0.0
+model_SL CLASS,0.0,0.0
+model_SLK,0.0,0.0
+model_SQ5,0.0,0.0
+model_SQ7,0.0,0.0
+model_STREETKA,0.0,0.0
+model_SUPERB,0.0,0.0
+model_SUPRA,0.0,0.0
+model_T-CROSS,0.0,0.0
+model_T-ROC,0.0,0.0
+model_TERRACAN,0.0,0.0
+model_TIGRA,0.0,0.0
+model_TIGUAN,0.0,0.0
+model_TIGUAN ALLSPACE,0.0,0.0
+model_TOUAREG,0.0,0.0
+model_TOURAN,0.0,0.0
+model_TOURNEO CONNECT,0.0,0.0
+model_TOURNEO CUSTOM,0.0,0.0
+model_TRANSIT TOURNEO,0.0,0.0
+model_TT,0.0,0.0
+model_TUCSON,0.0,0.0
+model_UP,0.0,0.0
+model_URBAN CRUISER,0.0,0.0
+model_V CLASS,0.0,0.0
+model_VECTRA,0.0,0.0
+model_VELOSTER,0.0,0.0
+model_VERSO,0.0,0.0
+model_VERSO-S,0.0,0.0
+model_VIVA,0.0,0.0
+model_VIVARO,0.0,0.0
+model_X-CLASS,0.0,0.0
+model_X1,0.0,0.0
+model_X2,0.0,0.0
+model_X3,0.0,0.0
+model_X4,0.0,0.0
+model_X5,0.0,0.0
+model_X6,0.0,0.0
+model_X7,0.0,0.0
+model_YARIS,0.0,0.0
+model_YETI,0.0,0.0
+model_YETI OUTDOOR,0.0,0.0
+model_Z3,0.0,0.0
+model_Z4,0.0,0.0
+model_ZAFIRA,0.0,0.0
+model_ZAFIRA TOURER,0.0,0.0
+fuelType_Diesel,0.0,0.0
+fuelType_Electric,0.0,0.0
+fuelType_Hybrid,0.0,0.0
+fuelType_Other,0.0,0.0
+fuelType_Petrol,0.0,0.0
+transmission_Automatic,0.0,0.0
+transmission_Manual,0.0,0.0
+transmission_Other,0.0,0.0
+transmission_Semi-Auto,0.0,0.0

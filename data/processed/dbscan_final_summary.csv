@@ -1,0 +1,16 @@
+Metric,Value
+Algorithm,DBSCAN
+Total Vehicles,98409
+Direct Training Records,5000
+Approximate Assignments,93409
+Best EPS,1.3509
+Best Min Samples,30
+Number of Clusters,2
+Core Points,4250
+Noise Vehicles,4819
+Noise Percentage,4.9
+Silhouette Score,0.2362
+Davies-Bouldin Index,1.4906
+Calinski-Harabasz Score,773.5731
+Prediction Time (ms),29.32
+Assignment Consistency,True

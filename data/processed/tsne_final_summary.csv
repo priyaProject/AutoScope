@@ -1,0 +1,15 @@
+Metric,Value
+Total Vehicle Records,98409
+Visualization Records,5000
+Original Encoded Dimensions,23
+PCA Input Dimensions,9
+t-SNE Output Dimensions,2
+Best Perplexity,50
+Maximum Iterations,750
+PCA Trustworthiness,0.8963
+t-SNE Trustworthiness,0.988
+K-Means Clusters in Sample,6
+Hierarchical Clusters in Sample,2
+DBSCAN Clusters in Sample,2
+DBSCAN Noise Vehicles in Sample,242
+Saved Data Consistency,True

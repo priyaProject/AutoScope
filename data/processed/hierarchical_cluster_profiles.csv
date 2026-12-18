@@ -1,0 +1,3 @@
+Cluster,Total_Vehicles,Average_Price,Median_Price,Minimum_Price,Maximum_Price,Average_Age,Average_Mileage,Average_MPG,Average_Engine_Size,Average_Tax,Vehicle Share (%),Dominant_Brand,Dominant_Model,Dominant_Fuel,Dominant_Transmission,Segment Name,Business Recommendation
+0,75204,18531.01,16495.0,450,159999,2.51,19237.41,51.25,1.72,151.42,76.4198396488126,Ford,FIESTA,Petrol,Manual,Mid-Range Vehicles - H0,Highlight practical features and balanced pricing.
+1,23205,11093.74,10110.0,900,123456,4.33,36236.47,67.98,1.52,19.72,23.58016035118739,Ford,FIESTA,Diesel,Manual,Fuel-Efficient Vehicles - H1,Highlight fuel efficiency and potential ownership savings.

@@ -1,0 +1,501 @@
+car_age,mileage,tax,mpg,engineSize,brand,model,fuelType,transmission
+3,26500,145.0,54.3,1.4,Audi,Q2,Petrol,Semi-Auto
+4,65704,30.0,54.3,1.4,Vauxhall,CORSA,Petrol,Manual
+1,6100,145.0,41.5,3.0,BMW,4 SERIES,Petrol,Semi-Auto
+5,20995,30.0,64.2,2.0,Audi,A4,Diesel,Manual
+0,3325,145.0,40.3,1.5,Ford,FIESTA,Petrol,Manual
+3,5947,200.0,42.2,1.6,Vauxhall,MOKKA X,Petrol,Manual
+4,53855,30.0,62.8,2.0,BMW,3 SERIES,Diesel,Manual
+1,3184,145.0,42.8,1.5,Audi,Q2,Petrol,Manual
+3,17555,0.0,74.3,1.5,Ford,FOCUS,Diesel,Manual
+1,10031,145.0,45.6,1.0,Volkswagen,POLO,Petrol,Semi-Auto
+1,9117,145.0,54.3,2.0,BMW,3 SERIES,Diesel,Automatic
+6,55000,200.0,46.3,2.2,Hyundai,SANTA FE,Diesel,Manual
+1,6451,145.0,58.9,2.0,BMW,4 SERIES,Diesel,Semi-Auto
+4,68594,125.0,56.5,2.1,Mercedes-Benz,GLC CLASS,Diesel,Automatic
+4,30524,20.0,62.8,1.0,Skoda,CITIGO,Petrol,Manual
+4,46211,20.0,60.1,1.2,Volkswagen,POLO,Petrol,Manual
+1,8346,145.0,44.1,1.5,Audi,A3,Petrol,Automatic
+3,16491,145.0,55.4,2.0,Volkswagen,SCIROCCO,Diesel,Manual
+2,11741,145.0,47.9,1.4,Vauxhall,CORSA,Petrol,Automatic
+2,28241,145.0,53.3,1.0,Skoda,KAROQ,Petrol,Manual
+7,45270,30.0,54.3,1.2,Ford,FIESTA,Petrol,Manual
+1,6376,145.0,48.7,1.0,Vauxhall,ASTRA,Petrol,Manual
+4,46440,20.0,60.1,1.2,Volkswagen,POLO,Petrol,Manual
+3,30242,20.0,62.8,1.0,Skoda,CITIGO,Petrol,Manual
+3,24000,30.0,61.4,2.1,Mercedes-Benz,C CLASS,Diesel,Semi-Auto
+2,30144,145.0,65.7,1.0,Ford,FIESTA,Petrol,Manual
+5,25878,20.0,67.3,2.0,Ford,FOCUS,Diesel,Manual
+1,3345,145.0,53.3,1.3,Mercedes-Benz,A CLASS,Petrol,Semi-Auto
+0,936,145.0,54.3,1.2,Vauxhall,ASTRA,Petrol,Manual
+2,22414,145.0,36.7,3.0,Audi,A4,Petrol,Automatic
+3,14794,145.0,56.5,2.1,Mercedes-Benz,GLC CLASS,Diesel,Semi-Auto
+3,13300,145.0,60.1,1.0,Ford,FOCUS,Petrol,Manual
+3,14570,145.0,64.2,1.0,Volkswagen,UP,Petrol,Manual
+6,36885,125.0,51.4,1.2,Vauxhall,CORSA,Petrol,Manual
+6,62111,30.0,54.3,1.2,Ford,FIESTA,Petrol,Manual
+4,8886,125.0,54.3,1.2,Ford,FIESTA,Petrol,Manual
+4,23596,145.0,48.7,2.0,Audi,A4,Petrol,Manual
+1,3500,145.0,45.6,1.5,Skoda,SCALA,Petrol,Automatic
+4,63372,30.0,64.2,2.0,Ford,MONDEO,Diesel,Manual
+3,37225,240.0,44.1,3.0,Audi,A6,Diesel,Semi-Auto
+4,27470,0.0,65.7,1.0,Ford,FIESTA,Petrol,Manual
+6,29639,30.0,54.3,1.2,Ford,FIESTA,Petrol,Manual
+4,35421,145.0,55.4,2.0,BMW,X1,Diesel,Automatic
+4,19401,30.0,55.4,1.4,Vauxhall,CORSA,Petrol,Manual
+1,3302,150.0,40.9,1.5,Audi,Q3,Petrol,Manual
+4,24169,125.0,50.4,1.5,BMW,2 SERIES,Petrol,Manual
+5,33769,30.0,55.4,1.4,Audi,A1,Petrol,Manual
+2,33100,145.0,51.4,2.0,Vauxhall,INSIGNIA,Diesel,Automatic
+1,7695,145.0,67.3,2.0,Mercedes-Benz,E CLASS,Diesel,Semi-Auto
+10,45000,195.0,49.6,3.0,BMW,3 SERIES,Diesel,Manual
+0,5538,150.0,40.9,2.0,Mercedes-Benz,GLC CLASS,Diesel,Semi-Auto
+1,6092,145.0,49.6,1.0,Ford,FOCUS,Petrol,Manual
+5,17500,125.0,51.4,1.6,Mercedes-Benz,CLA CLASS,Petrol,Automatic
+3,11837,125.0,56.5,2.1,Mercedes-Benz,GLA CLASS,Diesel,Automatic
+4,25097,235.0,42.8,3.0,Audi,Q5,Diesel,Semi-Auto
+5,42030,160.0,48.7,2.0,Volkswagen,TIGUAN,Diesel,Manual
+2,12086,145.0,46.3,2.0,BMW,4 SERIES,Petrol,Manual
+1,13125,145.0,52.3,2.0,BMW,3 SERIES,Diesel,Semi-Auto
+2,2928,145.0,31.7,4.0,Mercedes-Benz,S CLASS,Petrol,Semi-Auto
+1,1669,145.0,43.5,1.4,Vauxhall,CORSA,Petrol,Manual
+1,12365,145.0,42.2,2.1,Mercedes-Benz,GLC CLASS,Diesel,Semi-Auto
+2,10541,145.0,70.6,1.6,Vauxhall,GRANDLAND X,Diesel,Manual
+3,8832,160.0,44.1,1.6,Ford,C-MAX,Petrol,Manual
+3,19581,145.0,60.1,1.0,Hyundai,I10,Petrol,Manual
+2,5875,145.0,55.4,1.4,Vauxhall,CORSA,Petrol,Manual
+1,14398,145.0,39.2,2.0,Volkswagen,TIGUAN,Diesel,Automatic
+1,4067,145.0,52.3,1.5,BMW,2 SERIES,Petrol,Manual
+3,34123,145.0,54.3,3.0,Mercedes-Benz,E CLASS,Diesel,Automatic
+4,32924,20.0,67.3,2.1,Mercedes-Benz,C CLASS,Diesel,Semi-Auto
+1,2000,145.0,38.2,1.5,Volkswagen,TIGUAN,Petrol,Manual
+1,3971,145.0,45.6,1.5,Volkswagen,GOLF,Petrol,Manual
+3,33574,145.0,76.3,1.6,Audi,A1,Diesel,Manual
+2,18000,145.0,53.3,1.2,Vauxhall,ADAM,Petrol,Manual
+1,9522,145.0,62.8,2.0,BMW,3 SERIES,Diesel,Semi-Auto
+1,10000,150.0,34.9,1.6,Hyundai,TUCSON,Petrol,Manual
+12,174000,220.0,44.8,1.8,Ford,GALAXY,Diesel,Manual
+2,21098,145.0,52.3,1.5,Skoda,KAROQ,Petrol,Manual
+3,26110,30.0,65.7,1.6,Volkswagen,TOURAN,Diesel,Semi-Auto
+5,66796,0.0,74.3,2.1,Mercedes-Benz,C CLASS,Hybrid,Semi-Auto
+6,39915,160.0,44.1,1.6,Ford,FOCUS,Petrol,Automatic
+3,30133,145.0,60.1,2.0,Ford,KUGA,Diesel,Manual
+1,500,145.0,50.4,2.0,Audi,A4,Diesel,Automatic
+4,28402,30.0,62.8,2.0,Audi,TT,Diesel,Manual
+5,62706,0.0,74.3,1.5,Ford,FOCUS,Diesel,Manual
+0,200,145.0,52.3,1.2,Vauxhall,CORSA,Petrol,Manual
+1,6378,145.0,51.4,1.0,Ford,ECOSPORT,Petrol,Manual
+1,13645,145.0,61.4,2.0,Mercedes-Benz,C CLASS,Diesel,Semi-Auto
+3,18262,145.0,43.5,1.4,Vauxhall,MOKKA X,Petrol,Automatic
+1,8000,145.0,54.3,2.0,Skoda,SUPERB,Diesel,Automatic
+1,16,145.0,51.4,2.0,Mercedes-Benz,C CLASS,Diesel,Semi-Auto
+2,9196,145.0,57.6,1.2,Hyundai,I10,Petrol,Manual
+1,6649,150.0,60.1,1.0,Skoda,FABIA,Petrol,Manual
+4,89114,30.0,65.7,2.0,BMW,X1,Diesel,Automatic
+2,17192,145.0,35.3,4.4,BMW,7 SERIES,Petrol,Semi-Auto
+3,39344,150.0,68.9,1.0,Toyota,AYGO,Petrol,Manual
+3,46030,145.0,51.4,1.4,Vauxhall,ASTRA,Petrol,Manual
+5,24140,30.0,55.4,1.4,Vauxhall,CORSA,Petrol,Manual
+1,2480,145.0,64.2,2.1,Mercedes-Benz,GLA CLASS,Diesel,Semi-Auto
+5,50460,150.0,47.9,1.6,Ford,FIESTA,Petrol,Manual
+2,17969,150.0,62.8,1.0,Volkswagen,POLO,Petrol,Manual
+1,8421,145.0,32.8,2.0,Volkswagen,GOLF,Petrol,Semi-Auto
+1,7010,145.0,47.9,1.6,Audi,Q2,Diesel,Manual
+0,2250,145.0,39.2,2.0,Skoda,KODIAQ,Diesel,Automatic
+5,23117,205.0,41.5,2.0,Ford,FOCUS,Petrol,Manual
+2,31511,145.0,56.5,1.0,Ford,FIESTA,Petrol,Manual
+1,4764,145.0,60.1,1.0,Ford,FOCUS,Petrol,Manual
+1,9544,145.0,54.3,2.0,Ford,S-MAX,Diesel,Manual
+4,16749,0.0,65.7,1.0,Ford,FIESTA,Petrol,Manual
+8,52451,0.0,70.6,1.8,Toyota,AURIS,Hybrid,Automatic
+1,100,150.0,45.6,1.0,Volkswagen,POLO,Petrol,Semi-Auto
+3,10782,150.0,58.9,1.0,Volkswagen,POLO,Petrol,Manual
+3,15500,30.0,58.0,1.3,Toyota,YARIS,Petrol,Manual
+2,22000,145.0,52.3,1.6,Mercedes-Benz,A CLASS,Petrol,Automatic
+3,27222,0.0,78.5,1.8,Toyota,AURIS,Hybrid,Automatic
+3,13938,145.0,43.5,1.4,Vauxhall,MOKKA X,Petrol,Automatic
+1,27079,150.0,53.3,2.0,Vauxhall,INSIGNIA,Diesel,Manual
+1,2127,145.0,57.7,1.0,Toyota,AYGO,Petrol,Manual
+4,18252,0.0,76.3,1.6,Vauxhall,ASTRA,Diesel,Manual
+3,26100,145.0,53.3,1.2,Vauxhall,ADAM,Petrol,Manual
+3,18494,145.0,64.2,1.5,Ford,ECOSPORT,Diesel,Manual
+1,7341,150.0,42.2,1.5,Audi,A3,Petrol,Semi-Auto
+1,3648,145.0,43.5,1.4,Vauxhall,CORSA,Petrol,Manual
+3,24727,30.0,53.3,1.4,Volkswagen,GOLF,Petrol,Manual
+5,45133,20.0,68.9,2.0,Volkswagen,PASSAT,Diesel,Manual
+1,608,145.0,42.2,2.0,Mercedes-Benz,C CLASS,Petrol,Automatic
+3,36209,240.0,38.2,3.0,Audi,A5,Petrol,Semi-Auto
+1,3544,150.0,40.9,2.0,Audi,Q3,Diesel,Manual
+5,32239,0.0,83.1,1.4,Volkswagen,POLO,Diesel,Manual
+6,44247,235.0,44.8,3.0,Audi,A7,Diesel,Semi-Auto
+2,8781,145.0,41.5,2.0,Ford,FOCUS,Petrol,Manual
+4,39937,30.0,55.4,1.4,Audi,A1,Petrol,Manual
+12,79381,,,2.0,Ford,FOCUS,Diesel,Manual
+7,58610,145.0,47.9,1.6,Ford,FOCUS,Petrol,Manual
+3,35753,30.0,64.2,1.5,Ford,ECOSPORT,Diesel,Manual
+5,49476,30.0,53.3,1.4,Volkswagen,GOLF,Petrol,Manual
+4,26656,125.0,57.6,2.0,BMW,X1,Diesel,Semi-Auto
+8,61000,205.0,47.9,2.0,Audi,Q3,Diesel,Semi-Auto
+3,22000,150.0,51.4,1.4,Volkswagen,TOURAN,Petrol,Semi-Auto
+1,8346,145.0,44.8,1.4,Vauxhall,CORSA,Petrol,Manual
+1,5500,135.0,72.4,2.0,Toyota,COROLLA,Hybrid,Automatic
+3,25000,,,1.5,Ford,FOCUS,Diesel,Manual
+3,22964,145.0,41.5,1.4,Vauxhall,ZAFIRA,Petrol,Manual
+2,15423,145.0,54.3,1.4,Vauxhall,CORSA,Petrol,Manual
+13,42315,200.0,40.4,1.6,Volkswagen,GOLF,Petrol,Manual
+3,30000,30.0,64.2,1.5,Ford,ECOSPORT,Diesel,Manual
+4,39311,20.0,67.3,2.0,Volkswagen,GOLF,Diesel,Manual
+1,17452,145.0,44.8,1.2,Vauxhall,CROSSLAND X,Petrol,Manual
+3,75882,145.0,53.3,3.0,Audi,A4,Diesel,Semi-Auto
+4,21897,0.0,69.0,1.0,Toyota,AYGO,Petrol,Manual
+3,90970,0.0,78.5,1.8,Toyota,AURIS,Hybrid,Automatic
+3,5200,20.0,64.2,1.0,Volkswagen,UP,Petrol,Manual
+1,7645,145.0,62.8,1.5,Mercedes-Benz,A CLASS,Diesel,Semi-Auto
+3,27850,150.0,47.9,1.2,Toyota,C-HR,Petrol,Automatic
+5,44787,125.0,54.3,1.2,Ford,FIESTA,Petrol,Manual
+4,34553,125.0,58.9,2.0,Audi,A5,Diesel,Manual
+3,54590,150.0,47.9,2.0,BMW,3 SERIES,Petrol,Automatic
+3,26600,0.0,67.3,1.0,Audi,A1,Petrol,Manual
+3,19685,145.0,58.9,1.2,Hyundai,I20,Petrol,Manual
+2,10985,145.0,39.2,1.4,Vauxhall,MOKKA X,Petrol,Manual
+1,11022,145.0,51.4,1.0,Ford,FOCUS,Petrol,Automatic
+1,2360,150.0,67.3,1.0,Skoda,CITIGO,Petrol,Manual
+6,67441,125.0,52.3,1.3,Toyota,YARIS,Petrol,Manual
+4,52000,30.0,62.8,2.0,BMW,5 SERIES,Diesel,Automatic
+4,9443,125.0,51.4,2.0,Mercedes-Benz,C CLASS,Petrol,Semi-Auto
+1,13500,145.0,38.2,2.0,Ford,KUGA,Diesel,Manual
+1,9034,150.0,42.2,2.0,Skoda,KODIAQ,Diesel,Automatic
+5,107390,30.0,64.2,2.0,Audi,A6,Diesel,Automatic
+5,69664,0.0,69.0,1.0,Toyota,AYGO,Petrol,Manual
+1,6831,145.0,38.2,2.0,Audi,Q5,Diesel,Semi-Auto
+13,119168,300.0,33.6,1.8,Mercedes-Benz,C CLASS,Petrol,Automatic
+3,6009,145.0,56.5,2.1,Mercedes-Benz,GLA CLASS,Diesel,Semi-Auto
+4,28333,0.0,65.7,1.0,Ford,FIESTA,Petrol,Manual
+1,10,145.0,37.7,3.0,BMW,X5,Diesel,Automatic
+1,5000,145.0,34.9,1.6,Hyundai,TUCSON,Petrol,Manual
+3,31834,160.0,44.8,2.0,BMW,X1,Petrol,Semi-Auto
+4,21596,0.0,67.3,1.0,Audi,A1,Petrol,Manual
+3,32668,125.0,56.5,2.0,Ford,S-MAX,Diesel,Manual
+1,438,145.0,44.1,2.0,Mercedes-Benz,C CLASS,Petrol,Semi-Auto
+5,29865,145.0,53.3,1.7,Hyundai,IX35,Diesel,Manual
+1,9396,145.0,72.4,2.0,Mercedes-Benz,E CLASS,Diesel,Semi-Auto
+5,25966,200.0,42.2,1.4,Vauxhall,ZAFIRA,Petrol,Manual
+5,37341,125.0,53.3,1.4,Vauxhall,CORSA,Petrol,Manual
+3,35000,150.0,47.9,2.0,Ford,EDGE,Diesel,Semi-Auto
+4,21251,20.0,58.9,1.0,Volkswagen,POLO,Petrol,Manual
+5,70920,145.0,54.3,2.0,Volkswagen,CC,Diesel,Automatic
+4,21099,160.0,44.8,1.5,Ford,ECOSPORT,Petrol,Semi-Auto
+3,16855,150.0,34.0,3.0,Audi,Q5,Petrol,Semi-Auto
+1,500,260.0,35.8,2.3,Mercedes-Benz,X-CLASS,Diesel,Automatic
+3,9215,300.0,34.0,3.0,BMW,M4,Petrol,Semi-Auto
+0,100,145.0,54.3,1.2,Vauxhall,ASTRA,Petrol,Manual
+3,41558,145.0,60.1,1.5,Toyota,YARIS,Petrol,Automatic
+5,24288,145.0,54.3,2.0,BMW,X3,Diesel,Automatic
+1,13663,150.0,21.4,5.2,Audi,R8,Petrol,Automatic
+1,836,145.0,43.5,2.0,Mercedes-Benz,C CLASS,Petrol,Semi-Auto
+4,54441,20.0,68.9,2.0,Volkswagen,PASSAT,Diesel,Manual
+5,49115,30.0,61.4,2.0,Skoda,OCTAVIA,Diesel,Manual
+1,5042,135.0,113.0,1.5,BMW,2 SERIES,Hybrid,Automatic
+1,12026,150.0,56.5,1.5,Vauxhall,GRANDLAND X,Diesel,Manual
+1,11578,150.0,53.3,1.3,Mercedes-Benz,A CLASS,Petrol,Semi-Auto
+2,16412,145.0,65.7,1.0,Ford,FIESTA,Petrol,Manual
+4,11862,200.0,40.9,1.4,Vauxhall,ZAFIRA,Petrol,Automatic
+2,7672,145.0,60.1,1.0,Hyundai,I10,Petrol,Manual
+2,24601,145.0,61.4,1.6,Volkswagen,GOLF,Diesel,Manual
+4,76200,30.0,61.4,2.1,Mercedes-Benz,C CLASS,Diesel,Automatic
+3,23307,150.0,58.9,1.2,Skoda,FABIA,Petrol,Manual
+2,16564,150.0,47.1,1.5,Toyota,YARIS,Petrol,Automatic
+1,1998,145.0,57.7,1.0,Toyota,AYGO,Petrol,Manual
+6,47945,300.0,32.8,2.0,Volkswagen,TIGUAN,Petrol,Automatic
+0,1500,145.0,31.4,,Audi,Q3,Petrol,Automatic
+1,9058,150.0,51.4,2.0,BMW,1 SERIES,Diesel,Semi-Auto
+4,14621,30.0,54.3,1.0,Ford,GRAND C-MAX,Petrol,Manual
+3,29124,145.0,88.3,1.5,Ford,FIESTA,Diesel,Manual
+7,45166,30.0,64.2,2.1,Mercedes-Benz,A CLASS,Diesel,Automatic
+2,14274,150.0,47.1,1.5,Toyota,YARIS,Petrol,Automatic
+3,7191,160.0,43.5,1.4,Vauxhall,MOKKA X,Petrol,Semi-Auto
+6,26000,555.0,28.0,5.5,Mercedes-Benz,S CLASS,Petrol,Automatic
+2,16429,145.0,,1.2,Toyota,C-HR,Petrol,Manual
+1,8491,145.0,36.2,1.5,Volkswagen,TIGUAN,Other,Automatic
+4,8417,30.0,70.6,2.0,Mercedes-Benz,SLK,Diesel,Semi-Auto
+1,50,145.0,44.1,1.5,Skoda,KAMIQ,Petrol,Semi-Auto
+2,15492,145.0,56.5,2.1,Mercedes-Benz,GLC CLASS,Diesel,Semi-Auto
+5,26832,150.0,47.1,2.0,Volkswagen,GOLF,Petrol,Manual
+2,10900,145.0,52.3,1.4,Audi,Q2,Petrol,Manual
+5,42331,30.0,65.7,1.5,Mercedes-Benz,A CLASS,Diesel,Semi-Auto
+1,7061,145.0,46.3,1.2,Hyundai,I20,Petrol,Manual
+4,9913,160.0,44.1,1.6,Ford,B-MAX,Petrol,Semi-Auto
+2,7545,150.0,54.3,1.0,Ford,ECOSPORT,Petrol,Manual
+1,3400,145.0,49.6,1.6,Hyundai,TUCSON,Diesel,Manual
+3,41210,145.0,42.2,1.6,Vauxhall,MOKKA X,Petrol,Manual
+2,8578,145.0,58.9,1.0,Ford,FIESTA,Petrol,Manual
+3,13146,145.0,88.3,1.5,Ford,FIESTA,Diesel,Manual
+1,2800,145.0,43.5,2.0,Volkswagen,SHARAN,Diesel,Manual
+6,42218,200.0,46.3,2.1,Mercedes-Benz,M CLASS,Diesel,Semi-Auto
+4,24642,0.0,67.3,1.0,Audi,A1,Petrol,Manual
+3,18458,145.0,47.1,1.6,Mercedes-Benz,GLA CLASS,Petrol,Manual
+5,22000,20.0,58.8,1.0,Skoda,FABIA,Petrol,Manual
+6,21798,20.0,68.9,2.0,BMW,3 SERIES,Diesel,Manual
+3,10959,145.0,51.4,1.4,Audi,A4,Petrol,Manual
+7,47000,145.0,47.9,1.6,Mercedes-Benz,B CLASS,Petrol,Automatic
+3,20101,145.0,57.6,2.0,BMW,X1,Diesel,Semi-Auto
+2,7032,145.0,62.8,1.0,Vauxhall,VIVA,Petrol,Semi-Auto
+4,32379,0.0,74.3,2.0,Audi,A4,Diesel,Manual
+1,2633,150.0,31.4,2.0,Skoda,KODIAQ,Petrol,Automatic
+4,12902,200.0,42.2,1.6,Vauxhall,MOKKA X,Petrol,Manual
+1,13035,145.0,39.2,1.4,Vauxhall,MOKKA X,Petrol,Manual
+4,14466,0.0,65.7,1.0,Ford,FIESTA,Petrol,Manual
+5,91498,125.0,61.4,2.0,BMW,5 SERIES,Diesel,Manual
+4,15138,30.0,54.3,1.4,Vauxhall,CORSA,Petrol,Manual
+2,14754,145.0,47.1,1.4,Vauxhall,MOKKA X,Petrol,Manual
+4,38014,30.0,65.7,2.1,Mercedes-Benz,A CLASS,Diesel,Manual
+5,18230,20.0,67.3,1.5,Ford,FOCUS,Diesel,Semi-Auto
+5,56000,20.0,67.3,2.0,BMW,1 SERIES,Diesel,Semi-Auto
+1,1683,145.0,55.4,2.0,Mercedes-Benz,C CLASS,Diesel,Semi-Auto
+3,36347,145.0,65.7,2.0,Mercedes-Benz,E CLASS,Diesel,Automatic
+1,7203,150.0,55.4,2.0,Audi,Q5,Diesel,Semi-Auto
+3,2650,145.0,65.7,1.0,Ford,FIESTA,Petrol,Manual
+3,14894,300.0,34.0,3.0,BMW,M3,Petrol,Semi-Auto
+1,6206,145.0,47.1,1.5,Volkswagen,GOLF,Petrol,Manual
+2,11827,145.0,60.1,2.1,Mercedes-Benz,C CLASS,Diesel,Semi-Auto
+3,34929,145.0,42.8,3.0,Mercedes-Benz,GLE CLASS,Diesel,Semi-Auto
+3,32074,150.0,61.4,1.6,Volkswagen,GOLF,Diesel,Manual
+2,18822,145.0,68.9,1.6,Skoda,OCTAVIA,Diesel,Manual
+3,87241,145.0,68.9,2.0,Volkswagen,PASSAT,Diesel,Manual
+4,37806,0.0,78.5,1.6,Vauxhall,ASTRA,Diesel,Manual
+0,771,145.0,53.3,1.0,Hyundai,I10,Petrol,Manual
+2,21218,145.0,51.4,1.4,Vauxhall,ASTRA,Petrol,Manual
+1,14049,150.0,44.8,1.6,Mercedes-Benz,GLA CLASS,Petrol,Automatic
+1,4432,145.0,47.9,2.0,Audi,A6,Diesel,Automatic
+6,19438,0.0,69.0,1.0,Toyota,AYGO,Petrol,Manual
+4,29906,0.0,69.0,1.0,Toyota,AYGO,Petrol,Manual
+1,3711,145.0,48.7,1.0,Ford,FIESTA,Petrol,Semi-Auto
+6,60690,145.0,55.4,2.1,Mercedes-Benz,E CLASS,Diesel,Automatic
+2,13145,145.0,52.3,1.4,Audi,Q2,Petrol,Automatic
+2,6850,145.0,57.7,1.0,Ford,FOCUS,Petrol,Manual
+5,40472,0.0,78.4,1.6,Hyundai,I30,Diesel,Manual
+4,8246,0.0,66.0,1.0,Toyota,YARIS,Petrol,Manual
+4,17000,30.0,55.4,1.4,Vauxhall,CORSA,Petrol,Manual
+1,10,150.0,62.8,2.0,Volkswagen,GOLF,Diesel,Manual
+5,140000,20.0,68.9,2.0,Volkswagen,PASSAT,Diesel,Manual
+2,7943,150.0,55.4,1.5,Skoda,OCTAVIA,Petrol,Semi-Auto
+4,26500,125.0,52.3,1.4,Volkswagen,SCIROCCO,Petrol,Manual
+2,3022,145.0,44.8,1.6,Hyundai,TUCSON,Petrol,Manual
+2,14675,145.0,68.9,1.5,Mercedes-Benz,A CLASS,Diesel,Manual
+1,7000,260.0,35.8,2.3,Mercedes-Benz,X-CLASS,Diesel,Automatic
+4,9966,145.0,52.3,2.0,Ford,S-MAX,Diesel,Automatic
+11,110931,160.0,51.4,2.0,BMW,3 SERIES,Diesel,Semi-Auto
+1,10,145.0,52.3,1.5,BMW,2 SERIES,Petrol,Manual
+1,13284,145.0,56.5,2.0,Mercedes-Benz,A CLASS,Diesel,Semi-Auto
+1,7000,145.0,34.0,3.0,Volkswagen,TOUAREG,Diesel,Semi-Auto
+1,7793,145.0,39.2,1.4,Vauxhall,MOKKA X,Petrol,Manual
+1,5260,145.0,48.7,3.0,Mercedes-Benz,S CLASS,Diesel,Automatic
+6,44010,150.0,53.3,1.7,Vauxhall,MOKKA,Diesel,Automatic
+5,65987,235.0,42.8,3.0,Volkswagen,TOUAREG,Diesel,Semi-Auto
+1,2840,145.0,74.3,1.5,Ford,FOCUS,Diesel,Automatic
+4,22312,160.0,51.4,3.0,BMW,5 SERIES,Diesel,Automatic
+1,1881,145.0,47.9,2.0,Audi,A6,Diesel,Automatic
+3,16172,145.0,47.1,1.4,Vauxhall,MOKKA X,Petrol,Manual
+3,30379,20.0,57.6,2.5,Toyota,RAV4,Hybrid,Automatic
+4,27636,0.0,83.1,1.5,BMW,1 SERIES,Diesel,Manual
+4,58557,20.0,68.9,2.0,BMW,X1,Diesel,Manual
+1,25587,145.0,32.5,2.0,Ford,TOURNEO CUSTOM,Diesel,Manual
+1,15,145.0,32.1,2.0,Audi,Q5,Petrol,Semi-Auto
+5,56282,0.0,68.9,1.6,Volkswagen,GOLF,Diesel,Manual
+1,8869,145.0,39.2,1.4,Vauxhall,MOKKA X,Petrol,Manual
+6,44951,150.0,53.3,2.0,Ford,KUGA,Diesel,Manual
+1,10,145.0,54.3,1.0,Volkswagen,UP,Petrol,Manual
+1,2131,145.0,38.2,1.5,Volkswagen,TIGUAN,Petrol,Manual
+2,9084,145.0,54.3,1.5,Volkswagen,GOLF SV,Petrol,Semi-Auto
+2,39840,150.0,40.9,3.0,Mercedes-Benz,S CLASS,Petrol,Automatic
+3,45854,150.0,41.5,2.0,Ford,FOCUS,Petrol,Manual
+2,18253,145.0,65.7,1.0,Ford,FIESTA,Petrol,Manual
+4,35787,125.0,55.4,2.1,Mercedes-Benz,GLA CLASS,Diesel,Automatic
+1,4994,145.0,57.7,1.6,Volkswagen,GOLF,Diesel,Manual
+3,21899,20.0,60.1,1.2,Volkswagen,POLO,Petrol,Manual
+5,45362,20.0,64.2,1.0,Skoda,CITIGO,Petrol,Automatic
+3,30850,150.0,54.3,2.0,Ford,KUGA,Diesel,Manual
+0,1700,145.0,47.9,2.0,Volkswagen,TIGUAN,Diesel,Manual
+2,15408,145.0,50.4,2.0,Mercedes-Benz,C CLASS,Petrol,Semi-Auto
+1,10,135.0,141.2,1.5,BMW,I8,Hybrid,Automatic
+1,10000,260.0,33.6,3.0,Volkswagen,AMAROK,Diesel,Automatic
+2,19886,150.0,50.4,1.4,Audi,Q2,Petrol,Manual
+5,44821,0.0,80.7,1.6,Audi,A1,Diesel,Manual
+1,19942,150.0,50.4,1.5,Vauxhall,INSIGNIA,Petrol,Manual
+6,42869,30.0,55.4,1.2,Audi,A1,Petrol,Manual
+3,36355,30.0,61.4,2.0,Audi,A3,Diesel,Semi-Auto
+4,47027,145.0,55.4,2.0,BMW,X1,Diesel,Semi-Auto
+0,363,145.0,50.4,1.0,Ford,PUMA,Petrol,Manual
+1,6164,135.0,74.3,1.8,Toyota,C-HR,Hybrid,Automatic
+1,2860,145.0,62.8,2.0,Volkswagen,GOLF,Diesel,Manual
+1,13276,145.0,61.4,2.0,Mercedes-Benz,C CLASS,Diesel,Semi-Auto
+3,25237,305.0,37.2,3.0,Mercedes-Benz,GLS CLASS,Diesel,Automatic
+1,2136,145.0,54.3,2.0,Mercedes-Benz,C CLASS,Diesel,Semi-Auto
+2,12299,150.0,55.4,1.1,Ford,FIESTA,Petrol,Manual
+2,10839,150.0,60.1,1.0,Volkswagen,POLO,Petrol,Manual
+3,19251,150.0,64.2,1.0,Volkswagen,UP,Petrol,Manual
+1,2000,145.0,47.1,1.0,Skoda,KAMIQ,Petrol,Manual
+4,13893,0.0,65.7,1.0,Ford,FIESTA,Petrol,Manual
+6,42994,145.0,50.4,1.6,BMW,1 SERIES,Petrol,Manual
+1,21,145.0,32.1,2.0,Audi,Q5,Petrol,Semi-Auto
+6,35711,30.0,55.4,1.0,Vauxhall,CORSA,Petrol,Manual
+6,78767,150.0,47.9,1.6,Ford,FOCUS,Petrol,Manual
+1,6857,145.0,51.4,1.6,Audi,A3,Diesel,Manual
+1,8183,145.0,57.7,1.0,Skoda,FABIA,Petrol,Manual
+0,4574,145.0,56.5,1.0,Toyota,AYGO,Petrol,Semi-Auto
+2,8910,145.0,44.1,2.0,Volkswagen,GOLF,Petrol,Semi-Auto
+4,33500,200.0,45.6,3.0,Audi,Q5,Diesel,Semi-Auto
+2,14295,150.0,60.1,1.0,Ford,FOCUS,Petrol,Manual
+4,25501,0.0,65.7,1.0,Skoda,CITIGO,Petrol,Automatic
+3,15900,150.0,50.4,2.0,Audi,A4,Petrol,Semi-Auto
+4,50000,125.0,58.9,2.0,BMW,3 SERIES,Diesel,Manual
+1,7055,145.0,37.2,2.0,Ford,EDGE,Diesel,Semi-Auto
+1,13717,145.0,51.4,1.4,Vauxhall,ASTRA,Petrol,Manual
+5,41050,30.0,65.7,1.7,Hyundai,I40,Diesel,Manual
+2,189,145.0,57.7,1.6,Volkswagen,POLO,Diesel,Manual
+1,5681,145.0,60.1,1.0,Ford,FOCUS,Petrol,Manual
+4,46003,160.0,51.4,3.0,BMW,3 SERIES,Diesel,Automatic
+3,23117,145.0,49.6,1.4,Vauxhall,ASTRA,Petrol,Manual
+0,5000,145.0,49.6,1.0,Volkswagen,POLO,Petrol,Manual
+2,14005,145.0,55.4,1.1,Ford,FIESTA,Petrol,Manual
+1,10100,145.0,33.6,3.0,BMW,X5,Diesel,Semi-Auto
+5,53588,160.0,47.1,1.4,Vauxhall,GTC,Petrol,Manual
+4,43000,20.0,64.2,1.0,Vauxhall,ASTRA,Petrol,Manual
+1,6961,145.0,50.4,2.0,Audi,A3,Diesel,Semi-Auto
+3,40967,125.0,51.4,1.4,Vauxhall,ASTRA,Petrol,Manual
+4,23420,30.0,62.8,2.0,Volkswagen,SCIROCCO,Diesel,Automatic
+3,31775,145.0,40.9,2.0,Mercedes-Benz,A CLASS,Petrol,Semi-Auto
+4,22873,145.0,48.7,1.4,Hyundai,I30,Petrol,Manual
+1,15139,145.0,44.1,1.0,Hyundai,KONA,Petrol,Manual
+1,4068,150.0,40.9,3.0,BMW,X4,Diesel,Semi-Auto
+3,30112,145.0,43.5,2.0,Mercedes-Benz,GLA CLASS,Petrol,Automatic
+3,19531,125.0,51.4,1.4,Vauxhall,ASTRA,Petrol,Manual
+7,48872,205.0,47.1,3.0,Mercedes-Benz,E CLASS,Diesel,Automatic
+1,1051,145.0,47.9,2.0,BMW,3 SERIES,Petrol,Semi-Auto
+11,98561,150.0,54.7,2.0,Vauxhall,INSIGNIA,Diesel,Manual
+3,10740,145.0,65.7,2.0,BMW,5 SERIES,Diesel,Automatic
+4,68000,0.0,88.3,1.5,Ford,FIESTA,Diesel,Manual
+6,53164,200.0,44.8,2.0,Skoda,YETI OUTDOOR,Diesel,Semi-Auto
+4,72676,0.0,134.5,2.0,Mercedes-Benz,C CLASS,Hybrid,Automatic
+1,8256,145.0,50.4,1.5,Vauxhall,INSIGNIA,Petrol,Manual
+7,30000,30.0,53.3,1.4,Volkswagen,GOLF,Petrol,Manual
+1,3037,150.0,49.6,2.0,Volkswagen,T-ROC,Diesel,Semi-Auto
+1,2000,145.0,47.9,1.2,Ford,KA+,Petrol,Manual
+5,24619,0.0,69.0,1.0,Toyota,AYGO,Petrol,Manual
+4,58689,30.0,60.1,2.0,Audi,Q3,Diesel,Manual
+3,33456,150.0,54.3,1.4,Volkswagen,GOLF,Petrol,Semi-Auto
+1,13192,150.0,44.1,1.0,Hyundai,KONA,Petrol,Manual
+3,10381,20.0,60.1,1.2,Skoda,FABIA,Petrol,Semi-Auto
+5,37207,20.0,60.1,1.2,Volkswagen,POLO,Petrol,Manual
+0,3000,,,2.0,Mercedes-Benz,C CLASS,Diesel,Automatic
+1,8607,145.0,44.1,1.0,Ford,ECOSPORT,Petrol,Automatic
+4,22892,0.0,65.7,1.0,Ford,FIESTA,Petrol,Manual
+3,19365,20.0,60.1,1.4,Audi,A3,Petrol,Manual
+4,22949,20.0,62.8,1.0,Vauxhall,VIVA,Petrol,Manual
+5,50374,20.0,65.7,2.1,Mercedes-Benz,C CLASS,Diesel,Semi-Auto
+4,6194,20.0,61.4,1.4,Volkswagen,POLO,Petrol,Manual
+4,35410,200.0,40.9,1.6,Vauxhall,MOKKA,Petrol,Manual
+5,54349,125.0,58.9,2.0,Ford,MONDEO,Diesel,Automatic
+4,11210,30.0,62.8,2.0,Skoda,SUPERB,Diesel,Semi-Auto
+1,13835,145.0,54.3,1.5,Skoda,OCTAVIA,Petrol,Semi-Auto
+5,48800,0.0,134.5,1.5,BMW,I8,Other,Automatic
+3,34590,0.0,78.4,1.6,Hyundai,I30,Diesel,Manual
+3,23820,145.0,60.1,1.0,Audi,A3,Petrol,Manual
+6,39920,30.0,64.2,2.1,Mercedes-Benz,C CLASS,Diesel,Semi-Auto
+1,6542,145.0,61.4,2.0,Mercedes-Benz,C CLASS,Diesel,Automatic
+3,13663,20.0,60.1,1.2,Volkswagen,POLO,Petrol,Manual
+3,18295,150.0,53.3,2.0,Vauxhall,INSIGNIA,Diesel,Manual
+3,20730,145.0,65.7,2.0,Mercedes-Benz,E CLASS,Diesel,Automatic
+6,48883,200.0,44.8,2.0,Skoda,YETI OUTDOOR,Diesel,Semi-Auto
+1,13875,150.0,57.7,1.0,Skoda,OCTAVIA,Petrol,Automatic
+1,13101,,,2.0,Mercedes-Benz,C CLASS,Diesel,Automatic
+2,11981,150.0,65.7,1.0,Ford,FIESTA,Petrol,Manual
+1,6296,145.0,60.1,1.6,Mercedes-Benz,C CLASS,Diesel,Automatic
+9,18233,200.0,42.8,1.2,Ford,FIESTA,Petrol,Manual
+4,40468,30.0,55.4,1.4,Audi,A1,Petrol,Manual
+2,3752,145.0,49.6,2.0,BMW,X2,Diesel,Manual
+1,3711,145.0,47.9,1.5,Toyota,YARIS,Petrol,Manual
+1,847,150.0,50.4,1.0,Skoda,FABIA,Petrol,Manual
+4,14570,0.0,78.0,1.5,Toyota,YARIS,Hybrid,Automatic
+1,6096,145.0,64.2,2.0,Ford,FOCUS,Diesel,Automatic
+1,12145,135.0,47.9,2.0,Ford,MONDEO,Hybrid,Automatic
+4,16327,30.0,56.5,1.4,Audi,A1,Petrol,Manual
+4,44617,30.0,64.2,2.1,Mercedes-Benz,C CLASS,Diesel,Automatic
+2,33099,145.0,54.3,2.0,Vauxhall,INSIGNIA,Diesel,Manual
+7,46409,160.0,44.1,1.4,Volkswagen,GOLF,Petrol,Manual
+1,3417,145.0,40.3,1.5,Ford,FIESTA,Petrol,Manual
+3,13947,145.0,57.6,2.0,Volkswagen,TIGUAN,Diesel,Automatic
+1,15194,145.0,61.4,2.0,Mercedes-Benz,C CLASS,Diesel,Automatic
+4,10633,145.0,47.9,1.4,Audi,Q3,Petrol,Semi-Auto
+1,2336,145.0,39.2,1.2,Toyota,COROLLA,Petrol,Manual
+3,30650,145.0,61.4,1.7,Hyundai,TUCSON,Diesel,Manual
+4,41047,30.0,65.7,2.0,Audi,A3,Diesel,Manual
+3,18750,145.0,68.9,2.1,Mercedes-Benz,A CLASS,Diesel,Semi-Auto
+3,15107,140.0,76.3,1.5,Toyota,YARIS,Hybrid,Automatic
+1,10892,145.0,39.2,1.4,Vauxhall,MOKKA X,Petrol,Manual
+3,25919,0.0,65.7,1.0,Ford,FIESTA,Petrol,Manual
+4,28600,200.0,42.2,1.4,Hyundai,I20,Petrol,Automatic
+1,10,150.0,46.3,1.0,Vauxhall,VIVA,Petrol,Manual
+2,7368,145.0,41.5,1.2,Toyota,C-HR,Petrol,Manual
+4,20143,0.0,68.9,1.0,Volkswagen,POLO,Petrol,Manual
+4,15739,20.0,60.1,1.2,Volkswagen,POLO,Petrol,Manual
+4,33241,30.0,61.4,2.0,Audi,A3,Diesel,Semi-Auto
+1,5867,150.0,42.2,1.5,Volkswagen,GOLF,Petrol,Automatic
+2,3861,145.0,56.5,2.0,Volkswagen,CADDY MAXI LIFE,Diesel,Semi-Auto
+5,23115,160.0,44.1,1.6,Ford,B-MAX,Petrol,Automatic
+1,10,145.0,52.3,1.5,BMW,2 SERIES,Petrol,Manual
+1,3561,145.0,32.8,2.0,Volkswagen,GOLF,Petrol,Semi-Auto
+1,7848,145.0,68.9,1.5,Mercedes-Benz,A CLASS,Diesel,Semi-Auto
+3,19277,160.0,45.6,1.5,Ford,KUGA,Petrol,Manual
+5,21807,30.0,57.6,1.4,Audi,A1,Petrol,Manual
+3,24400,145.0,60.1,1.2,Volkswagen,POLO,Petrol,Manual
+1,3179,145.0,36.2,2.0,Mercedes-Benz,V CLASS,Diesel,Automatic
+1,7260,145.0,32.5,2.0,Volkswagen,T-ROC,Petrol,Semi-Auto
+3,14448,145.0,54.3,1.2,Ford,FIESTA,Petrol,Manual
+3,3654,150.0,51.4,1.2,Skoda,YETI OUTDOOR,Petrol,Semi-Auto
+6,22998,30.0,57.6,1.2,Hyundai,I20,Petrol,Manual
+5,52200,0.0,76.3,2.0,Vauxhall,INSIGNIA,Diesel,Manual
+1,3644,145.0,36.7,2.0,Mercedes-Benz,GLE CLASS,Diesel,Semi-Auto
+1,2619,145.0,31.4,2.0,Mercedes-Benz,CLS CLASS,Petrol,Semi-Auto
+5,22073,160.0,49.6,2.2,Toyota,RAV4,Diesel,Manual
+4,17800,,,2.0,Ford,FOCUS,Petrol,Manual
+1,8480,145.0,51.4,1.6,Audi,A3,Diesel,Manual
+3,20227,145.0,50.4,2.0,Volkswagen,TIGUAN,Diesel,Manual
+5,34799,145.0,53.3,2.1,Mercedes-Benz,C CLASS,Diesel,Automatic
+1,5672,145.0,70.6,2.0,Ford,FOCUS,Diesel,Manual
+4,30556,30.0,62.8,2.0,BMW,4 SERIES,Diesel,Automatic
+3,12500,150.0,47.1,1.4,Vauxhall,MOKKA X,Petrol,Manual
+0,1589,145.0,34.5,3.0,Volkswagen,TOUAREG,Diesel,Semi-Auto
+4,31000,30.0,62.8,2.0,Volkswagen,GOLF,Diesel,Semi-Auto
+1,7937,150.0,54.3,1.5,BMW,2 SERIES,Petrol,Manual
+5,34905,0.0,78.5,1.8,Toyota,AURIS,Hybrid,Automatic
+3,20604,145.0,65.7,2.1,Mercedes-Benz,C CLASS,Diesel,Semi-Auto
+1,9673,145.0,47.1,1.2,Vauxhall,CROSSLAND X,Petrol,Manual
+3,28208,20.0,60.1,1.2,Volkswagen,POLO,Petrol,Automatic
+1,4272,145.0,51.4,1.6,Audi,A3,Diesel,Manual
+4,21000,125.0,61.4,2.0,BMW,1 SERIES,Diesel,Semi-Auto
+1,11918,145.0,37.7,3.0,BMW,X5,Diesel,Automatic
+1,7908,145.0,53.3,1.3,Mercedes-Benz,A CLASS,Petrol,Semi-Auto
+4,33035,0.0,74.3,1.6,Audi,A1,Diesel,Automatic
+4,32501,30.0,64.2,1.5,Ford,GRAND C-MAX,Diesel,Manual
+0,480,145.0,39.8,2.0,Audi,A5,Petrol,Semi-Auto
+5,20857,300.0,34.9,2.0,Vauxhall,ASTRA,Petrol,Manual
+2,15183,145.0,57.7,1.0,Ford,FOCUS,Petrol,Manual
+1,2543,145.0,40.4,2.0,Vauxhall,INSIGNIA,Diesel,Automatic
+3,12091,145.0,58.9,1.5,Toyota,YARIS,Petrol,Manual
+3,39777,150.0,64.2,2.1,Mercedes-Benz,C CLASS,Diesel,Automatic
+7,40200,125.0,51.4,1.4,Vauxhall,CORSA,Petrol,Manual
+5,43872,30.0,55.0,1.3,Toyota,YARIS,Petrol,Manual
+2,7968,265.0,35.8,2.3,Mercedes-Benz,X-CLASS,Diesel,Automatic
+5,33203,0.0,76.4,1.8,Toyota,AURIS,Hybrid,Automatic
+5,47000,0.0,74.3,1.6,Skoda,OCTAVIA,Diesel,Manual
+3,26368,30.0,55.4,1.4,Volkswagen,GOLF,Petrol,Semi-Auto
+6,90004,0.0,74.3,1.6,Skoda,OCTAVIA,Diesel,Manual
+1,13896,150.0,55.4,1.5,Skoda,OCTAVIA,Petrol,Manual
+7,58297,200.0,47.7,2.0,Volkswagen,TIGUAN,Diesel,Semi-Auto
+2,16579,145.0,54.3,1.0,Ford,ECOSPORT,Petrol,Manual
+2,20823,145.0,47.9,2.0,Volkswagen,POLO,Petrol,Automatic
+1,4788,145.0,42.8,2.0,Mercedes-Benz,C CLASS,Petrol,Automatic
+2,13944,145.0,68.9,1.0,Toyota,AYGO,Petrol,Manual
+1,4963,145.0,42.8,1.5,Audi,A3,Petrol,Manual
+1,5376,145.0,47.1,1.5,Volkswagen,GOLF,Petrol,Manual

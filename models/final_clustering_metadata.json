@@ -1,0 +1,23 @@
+{
+    "project": "AutoScope",
+    "recommended_algorithm": "Hierarchical",
+    "deployment_model": "hierarchical_prediction_pipeline.pkl",
+    "algorithm_key": "hierarchical",
+    "selection_method": "Equal rank weighting of Silhouette, Davies-Bouldin, Calinski-Harabasz and coverage",
+    "comparison_training_records": 5000,
+    "comparison_evaluation_records": 3000,
+    "common_non_noise_records": 2855,
+    "evaluation_space": "Original preprocessed features",
+    "evaluation_type": "Internal clustering evaluation",
+    "segment_mapping": {
+        "0": "Mid-Range Vehicles - H0",
+        "1": "Fuel-Efficient Vehicles - H1"
+    },
+    "available_algorithms": {
+        "K-Means": "kmeans_pipeline.pkl",
+        "Hierarchical": "hierarchical_prediction_pipeline.pkl",
+        "DBSCAN": "dbscan_assignment_model.pkl"
+    },
+    "reference_year": 2020,
+    "random_state": 42
+}

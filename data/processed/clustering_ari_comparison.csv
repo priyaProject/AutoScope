@@ -1,0 +1,4 @@
+Comparison,Adjusted Rand Index
+K-Means vs Hierarchical,0.23613323120191118
+K-Means vs DBSCAN,0.23613323120191118
+Hierarchical vs DBSCAN,1.0

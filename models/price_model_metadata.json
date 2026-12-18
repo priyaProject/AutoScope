@@ -1,0 +1,46 @@
+{
+    "project": "AutoScope",
+    "model_name": "XGBoost",
+    "configuration": "Tuned Without Annual Mileage",
+    "reference_year": 2020,
+    "currency": "GBP",
+    "target": "Used car listing price",
+    "input_features": [
+        "car_age",
+        "mileage",
+        "tax",
+        "mpg",
+        "engineSize",
+        "brand",
+        "model",
+        "fuelType",
+        "transmission"
+    ],
+    "annual_mileage_enabled": false,
+    "training_records": 78727,
+    "testing_records": 19682,
+    "model_size_mb": 1.73,
+    "metrics": {
+        "Model": "XGBoost",
+        "Configuration": "Tuned Without Annual Mileage",
+        "Train R2": 0.979796290397644,
+        "Test R2": 0.9712221026420593,
+        "Test MAE": 1081.6405029296875,
+        "Test RMSE": 1692.5749614123447,
+        "CV RMSE": 1914.7269287109375,
+        "Training Time (sec)": 4.3578942000021925,
+        "R2 Gap": 0.008574187755584717
+    },
+    "best_tuned_parameters": {
+        "model__subsample": 0.9,
+        "model__reg_lambda": 5,
+        "model__reg_alpha": 0,
+        "model__n_estimators": 700,
+        "model__min_child_weight": 5,
+        "model__max_depth": 9,
+        "model__learning_rate": 0.1,
+        "model__colsample_bytree": 0.85
+    },
+    "sklearn_version": "1.9.1",
+    "xgboost_version": "3.4.1"
+}

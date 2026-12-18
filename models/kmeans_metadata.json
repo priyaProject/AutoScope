@@ -1,0 +1,35 @@
+{
+    "project": "AutoScope",
+    "algorithm": "K-Means",
+    "number_of_clusters": 6,
+    "use_pca": true,
+    "selected_method": "K-Means With PCA",
+    "total_vehicles": 98409,
+    "reference_year": 2020,
+    "evaluation_sample_size": 3000,
+    "evaluation_space": "Original preprocessed features",
+    "clustering_features": [
+        "car_age",
+        "mileage",
+        "mpg",
+        "engineSize",
+        "tax",
+        "brand",
+        "fuelType",
+        "transmission"
+    ],
+    "metrics": {
+        "Silhouette Score": 0.20067937001395714,
+        "Davies-Bouldin Index": 1.555184972829009,
+        "Calinski-Harabasz Score": 601.1420499428381
+    },
+    "segment_mapping": {
+        "0": "Fuel-Efficient Vehicles - C0",
+        "1": "Premium Vehicles - C1",
+        "2": "Mid-Range Vehicles - C2",
+        "3": "Mid-Range Vehicles - C3",
+        "4": "Budget and Economy Vehicles - C4",
+        "5": "Older High-Mileage Vehicles - C5"
+    },
+    "random_state": 42
+}
